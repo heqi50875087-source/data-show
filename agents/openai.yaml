@@ -1,0 +1,4 @@
+interface:
+  display_name: "秀数 Data Show"
+  short_description: "读懂 Excel，从 36 种动效中选图、配色和转场，制作公众号、PPT 底稿和视频预览"
+  default_prompt: "用 $data-show 把这份 Excel 做成一条动态数据短片。请检查口径，自选图表、配色与转场，给出预览和选片依据。"

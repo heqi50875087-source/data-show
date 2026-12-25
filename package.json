@@ -1,0 +1,19 @@
+{
+  "name": "data-show",
+  "version": "0.4.1",
+  "private": true,
+  "description": "秀数 Data Show | 从 Excel 到数据短片",
+  "scripts": {
+    "test": "python3 -B scripts/test.py"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.499",
+    "@remotion/bundler": "4.0.499",
+    "@remotion/renderer": "4.0.499",
+    "@remotion/player": "4.0.499",
+    "esbuild": "0.28.1"
+  },
+  "license": "MIT"
+}

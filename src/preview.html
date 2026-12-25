@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; media-src blob:; font-src data:">
+<title>秀数 Data Show | 离线放映</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffbf1;color:#1b1645;font:16px "Helvetica Neue",Arial,"PingFang SC",sans-serif}
+main{width:min(94vw,1440px);margin:auto}
+header{display:flex;align-items:center;padding:20px 0;gap:13px;border-bottom:1px solid #1b1645;margin-bottom:22px}
+strong{font-size:24px;letter-spacing:-.5px}em{font-weight:400;font-style:normal}header span{margin-right:auto;max-width:52%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+button,summary{cursor:pointer;font:inherit;color:inherit}button{display:flex;gap:9px;align-items:center;background:none;border:1px solid #dbd8ce;border-radius:9px;padding:12px}
+button b,h1 b{font:13px Menlo,monospace;opacity:.82}h1{font-weight:490;margin:1px 0 0;font-size:30px}h1 b{font-size:21px;margin-right:12px;color:#4935f9}p{line-height:1.58;font-size:15px}
+button[aria-pressed=true],button:hover{background:#3c30ec;color:white;border-color:#3c30ec}.rate{background:#dcff42;border-color:#dcff42;color:#101342}
+article{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(330px,1fr);gap:24px;align-items:start}
+.vertical{max-width:1030px}.vertical article{grid-template-columns:min(48%,calc((100dvh - 133px)*.5625)) auto}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:20px 0}
+section button{font-size:15px;padding:10px;text-align:left;overflow-wrap:anywhere}
+aside{min-width:0}footer{font-size:14px;opacity:.7;margin:18px 0;line-height:1.7}
+.table{max-height:245px;max-width:100%;overflow:auto}table{border-collapse:collapse;width:100%}td{padding:5px 8px;border-bottom:1px solid #cbcbe1;font-size:14px}tr:first-child{background:#2738de;color:white}
+@media(min-width:1000px){.wide aside:has(details) section{grid-template-columns:repeat(3,minmax(0,1fr))}.wide aside:has(details) section button{font-size:14px;padding:9px 5px;gap:5px}.screen{position:sticky;top:20px}}
+@media(max-width:860px){article,.vertical article{display:block}header{gap:6px;margin-bottom:12px;padding:12px 0}header span{display:none}strong{margin-right:auto;font-size:20px}button{font-size:14px;padding:10px}aside{margin:18px 0}h1{font-size:23px}.vertical .screen{max-width:min(92vw,calc((100dvh - 112px)*.5625));margin:auto}section button{font-size:14px;padding:9px 4px;gap:5px}}
+.guide{padding:24px 0 65px}.columns{display:grid;grid-template-columns:1fr 1fr;gap:18px}.columns td{padding:6px 3px}.columns button{width:100%;border:none;font-size:15px;padding:7px 4px;text-align:left;user-select:text}.columns caption{font-size:25px;text-align:left;margin:18px 0 10px}.columns td:first-child{width:43%}
+@media(max-width:960px){.columns{display:block}.columns button{font-size:14px}}
+</style><div id="root"></div><script type="application/json" id="source">/*PLAN*/</script><script>/*BUNDLE*/</script></html>
